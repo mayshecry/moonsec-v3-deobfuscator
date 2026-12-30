@@ -17,5 +17,5 @@ Devirtualize and dump bytecode to file:
 Devirtualize and dump bytecode disassembly to file:
     -dis -i <input> -o <output>
 ```
-<img>mrpenis.jpg</img>
-# moonsec-v3-deobfuscator
+<img src="mrpenis.jpg" alt="Image">
+
